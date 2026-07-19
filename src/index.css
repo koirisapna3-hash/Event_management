@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Inter', system_ui, sans-serif;
+}
+
+.input {
+  background-color: #09090b;
+  border: 1px solid #27251f;
+  width: 100%;
+  padding: 14px 22px;
+  border-radius: 16px;
+  font-size: 15px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #10b981;
+}
